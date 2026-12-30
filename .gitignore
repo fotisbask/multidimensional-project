@@ -1,0 +1,12 @@
+# Τα δεδομένα είναι μεγάλα (το GitHub δεν δέχεται αρχεία > 100 MB). Κατεβαίνουν από το Kaggle.
+data/*
+!data/prep_report.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/

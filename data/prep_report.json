@@ -1,0 +1,32 @@
+{
+  "rows_in": 568454,
+  "removed_missing": 0,
+  "removed_empty_text": 0,
+  "removed_invalid": 2,
+  "removed_duplicate_id": 0,
+  "removed_duplicate_review": 174872,
+  "rows_out": 393580,
+  "distinct_4d_points": 100439,
+  "ranges": {
+    "Score": [
+      1,
+      5
+    ],
+    "Time": [
+      939340800,
+      1351209600
+    ],
+    "HelpfulnessNumerator": [
+      0,
+      866
+    ],
+    "HelpfulnessDenominator": [
+      0,
+      923
+    ]
+  },
+  "date_range": [
+    "1999-10-08",
+    "2012-10-26"
+  ]
+}
